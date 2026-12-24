@@ -33,7 +33,7 @@ I tuned each model with 5-fold cross-validation on 80% of the customers, then te
 | Model | Cross-validation PR AUC | Test PR AUC | Test ROC AUC |
 |---|---|---|---|
 | Logistic regression | 0.324 | 0.334 | 0.696 |
-| XGBoost | 0.334 | 0.321 | 0.689 |
+| XGBoost | 0.331 | 0.316 | 0.688 |
 | Neural network (scikit-learn) | **0.345** | 0.333 | 0.694 |
 | Neural network (PyTorch, average of 5) | 0.342* | 0.333 | **0.700** |
 | Guessing | 0.139 | about 0.14 | 0.500 |
