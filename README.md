@@ -48,6 +48,19 @@ I don't report accuracy, because a model that says "nobody will leave" would be 
 - **Random starts matter.** The same network scored between 0.310 and 0.340 depending only on its starting weights, so small differences mean nothing.
 - **Correcting class imbalance did not help.** Class weights, undersampling and SMOTE did not improve the ranking, and they inflated the predicted risks so much that the campaign lost money.
 
+## The app
+
+![The app showing a customer's risk of leaving and whether an offer is worth making](app_screenshot.png)
+
+Describe a customer to see their risk of leaving, whether an offer is worth making, and what is behind the risk. The app uses logistic regression, because it did as well as the neural networks on the test customers and is easier to explain.
+
+After the setup steps below, run it on your own computer:
+
+```
+.venv\Scripts\python -m pip install -r app/requirements.txt
+.venv\Scripts\python -m streamlit run app/app.py
+```
+
 ## Notebooks
 
 | Notebook | What it does |
@@ -80,7 +93,7 @@ On Mac or Linux, use `.venv/bin/python` in the last line. Then open the notebook
 
 ## Next steps
 
-- A small Streamlit app to check the churn risk of a single customer
+- Put the app online, so that anyone can try it
 - Several months of usage history per customer, to spot people fading out earlier
 
 ## Author
