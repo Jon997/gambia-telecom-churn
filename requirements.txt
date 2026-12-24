@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+scikit-learn>=1.10
+xgboost
+torch
+joblib
+ipykernel
